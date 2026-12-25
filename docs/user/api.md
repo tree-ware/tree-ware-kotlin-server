@@ -1,12 +1,6 @@
 ---
 title: "API"
-layout: "titled"
-nav_order: "a"
-parent: "User Docs"
 ---
-
-{% include toc.md %}
-
 # Introduction
 
 A tree-ware server provides get and set access to a single model (in the future it will support access to multiple

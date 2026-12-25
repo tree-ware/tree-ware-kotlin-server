@@ -20,3 +20,7 @@ gradle-app.setting
 
 # Ignore embedded Cassandra files created during tests
 target/embeddedCassandra
+
+# MkDocs docs site (Material for MkDocs)
+site/
+mkdocs-material-venv/

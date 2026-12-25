@@ -1,0 +1,28 @@
+site_name: Tree-Ware Kotlin Server
+site_url: https://www.tree-ware.org/tree-ware-kotlin-server/
+nav:
+  - Home: index.md
+  - User Docs:
+    - Overview: user/index.md
+    - API: user/api.md
+  - Contributor Docs:
+    - Overview: contributor/index.md
+plugins:
+  - search
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: light green
+    accent: green
+  features:
+    - navigation.expand
+    - navigation.footer
+    - navigation.indexes
+    - navigation.path
+    - navigation.sections
+    - navigation.tracking
+    - search.highlight
+    - search.suggest
+    - toc.follow
+    - toc.integrate
